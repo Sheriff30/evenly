@@ -13,6 +13,7 @@ const LINKS = [
   { name: 'groups', label: 'nav.groups', icon: ReceiptText },
   { name: 'settings', label: 'nav.settings', icon: Settings },
 ] as const;
+const ACTIVE = 'text-accent! font-semibold md:bg-accent-subtle';
 
 const { t } = useI18n();
 </script>
@@ -38,7 +39,8 @@ const { t } = useI18n();
               <RouterLink
                 :to="{ name }"
                 class="flex items-center gap-2 rounded-md px-3 text-sm text-fg-muted focus-ring hover:text-fg max-md:h-14 max-md:flex-col max-md:justify-center max-md:gap-1 max-md:text-xs md:h-9"
-                active-class="text-accent! font-semibold md:bg-accent-subtle"
+                :exact-active-class="ACTIVE"
+                :active-class="name === 'groups' ? '' : ACTIVE"
               >
                 <component :is="icon" aria-hidden="true" class="size-4 max-md:size-5" />
                 {{ t(label) }}
