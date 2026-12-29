@@ -1,0 +1,236 @@
+{
+  "app": {
+    "name": "Evenly",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "notification": "Notification",
+    "page": "Page {page}",
+    "nextPage": "Next page",
+    "previousPage": "Previous page",
+    "failed": "That didn’t go through. Check your connection and try again."
+  },
+  "nav": {
+    "main": "Main menu",
+    "open": "Open the menu",
+    "settings": "Settings",
+    "groups": "Groups"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "signOut": "Sign out",
+    "guest": "Guest",
+    "leaveDemo": "Leave the demo"
+  },
+  "landing": {
+    "title": "Nobody chases anybody for money",
+    "text": "Write down who paid. Evenly works out who owes what, and settles the whole group in the fewest payments.",
+    "try": "Try it now",
+    "note": "No account needed to look around.",
+    "receipt": {
+      "title": "Saturday",
+      "taxi": "Taxi",
+      "dinner": "Dinner",
+      "tickets": "Tickets",
+      "cake": "Cake"
+    },
+    "tangle": {
+      "title": "Eight debts, three payments",
+      "text": "Everyone paid for something, so everyone owes everyone. Evenly cancels what cancels out and leaves only the payments that matter."
+    },
+    "ways": {
+      "title": "Because it isn’t always half and half",
+      "equally": {
+        "title": "Equally",
+        "text": "Tick who was there. The odd cents are shared out too."
+      },
+      "parts": {
+        "title": "By parts",
+        "text": "Two for the couple, one for you, none for whoever slept through it."
+      },
+      "exactly": {
+        "title": "Exactly",
+        "text": "Type what each person had, and see what is still left to give out."
+      }
+    },
+    "end": "Start with the next thing you share."
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "badEmail": "Enter a valid email address.",
+    "noPassword": "Enter your password.",
+    "noName": "Enter a name.",
+    "shortPassword": "Use at least {count} characters.",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back. Sign in to continue.",
+      "submit": "Sign in",
+      "forgot": "Forgot your password?",
+      "new": "New here?",
+      "invalid": "The email or password is incorrect.",
+      "failed": "We couldn’t sign you in. Check your connection and try again."
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check {email} for a link to confirm your account, then sign in.",
+      "weak": "That password is too easy to guess. Try a longer one.",
+      "failed": "We couldn’t create your account. Check your connection and try again."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account for {email}, a link is on its way.",
+      "failed": "We couldn’t send the link. Check your connection and try again.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password",
+      "failed": "This link has expired or was already used. Ask for a new one.",
+      "again": "Send a new link"
+    }
+  },
+  "settings": {
+    "text": "How the app looks and reads.",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "language": "Language"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "demo": {
+    "title": "Demo",
+    "open": "Try the demo, no account needed",
+    "banner": "This is a demo only you can see.",
+    "loading": "Setting up your demo…",
+    "failed": "The demo couldn’t start",
+    "failedText": "Check your connection and try again."
+  },
+  "balance": {
+    "owed": "You are owed",
+    "owe": "You owe",
+    "even": "You are even",
+    "owes": "owes",
+    "isOwed": "is owed"
+  },
+  "groups": {
+    "text": "A group for every trip, flat or dinner you share.",
+    "failed": "We couldn’t load your groups.",
+    "emptyTitle": "No groups yet",
+    "emptyText": "Start one for the next thing you share, and add what you spend.",
+    "people": "Nobody | {count} person | {count} people",
+    "spent": "{amount} spent",
+    "new": {
+      "open": "New group",
+      "title": "New group",
+      "name": "What is it for?",
+      "example": "Summer in Croatia",
+      "noName": "Give the group a name.",
+      "currency": "Currency",
+      "myName": "Your name in it",
+      "others": "Who else?",
+      "othersHint": "One name on each line. They don’t need an account.",
+      "submit": "Start the group"
+    }
+  },
+  "group": {
+    "goneTitle": "No such group",
+    "goneText": "It was deleted, or you are not in it.",
+    "remove": {
+      "open": "Delete the group",
+      "title": "Delete {name}?",
+      "text": "Its expenses and payments go with it, for everyone.",
+      "confirm": "Delete"
+    }
+  },
+  "expense": {
+    "title": "What was spent",
+    "add": "Add an expense",
+    "edit": "Change the expense",
+    "what": "What was it?",
+    "noTitle": "Say what it was.",
+    "amount": "Amount in {currency}",
+    "noAmount": "Enter an amount above zero.",
+    "when": "When",
+    "noDate": "Choose a day.",
+    "category": "Kind",
+    "categories": {
+      "food": "Food",
+      "home": "Home",
+      "travel": "Travel",
+      "fun": "Fun",
+      "shopping": "Shopping",
+      "other": "Other"
+    },
+    "payer": "Who paid?",
+    "save": "Save the expense",
+    "saved": "The expense is saved.",
+    "removed": "It is deleted.",
+    "paidBy": "{name} paid",
+    "yours": "your share {amount}",
+    "payment": "{from} paid {to} back",
+    "editOf": "Change {title}",
+    "removeOf": "Delete {title}",
+    "removePayment": "Delete the payment from {from} to {to}",
+    "emptyTitle": "Nothing spent yet",
+    "emptyText": "Add the first expense and Evenly works out who owes what."
+  },
+  "split": {
+    "title": "How to split it",
+    "equally": "Equally",
+    "parts": "By parts",
+    "exactly": "Exactly",
+    "partsOf": "{name}’s parts",
+    "amountOf": "{name}’s amount",
+    "left": "{amount} still to give out.",
+    "over": "{amount} too much.",
+    "unread": "One of these isn’t an amount."
+  },
+  "settle": {
+    "title": "Settle up",
+    "payments": "No payments needed | {count} payment and everyone is even | {count} payments and everyone is even",
+    "pays": "pays",
+    "pay": "Paid",
+    "payOf": "Record that {from} paid {to}",
+    "done": "{from} paid {to}.",
+    "none": "Everyone is even."
+  },
+  "people": {
+    "title": "People",
+    "me": "you",
+    "name": "A name",
+    "add": "Add this person",
+    "remove": "Remove {name}",
+    "involved": "{name} has paid or owes for something. Change those expenses first.",
+    "invite": "Send the link and they can add what they pay for.",
+    "copy": "Copy the invite link",
+    "copied": "Copied"
+  },
+  "join": {
+    "title": "Join a group",
+    "to": "You are invited to {name}",
+    "who": "Which one is you?",
+    "new": "I’m not on the list",
+    "submit": "Join the group",
+    "open": "Open the group",
+    "failed": "That didn’t work. Someone else may have taken that name: reload and choose again.",
+    "goneTitle": "This invite leads nowhere",
+    "goneText": "The group may have been deleted. Ask for a new link."
+  }
+}
