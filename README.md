@@ -2,7 +2,7 @@
 
 An app for groups that share what they spend. Write down who paid; it works out who owes what, and settles everyone in the fewest payments.
 
-**Live:** https://LIVE
+**Live:** https://evenly-orcin-tau.vercel.app
 
 ## What it does
 
