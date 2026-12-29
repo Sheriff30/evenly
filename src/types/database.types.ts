@@ -224,7 +224,16 @@ export type Database = {
         Returns: Json;
       };
       save_expense: {
-        Args: { group_id: string; expense_id: string; title: string; category: string; amount: number; paid_by: string; spent_on: string; shares: Json };
+        Args: {
+          group_id: string;
+          expense_id: string;
+          title: string;
+          category: string;
+          amount: number;
+          paid_by: string;
+          spent_on: string;
+          shares: Json;
+        };
         Returns: string;
       };
     };
