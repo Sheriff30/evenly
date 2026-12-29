@@ -26,6 +26,7 @@ export const formatMoney = (amount: number, currency: string, language: string) 
   return new Intl.NumberFormat(language, {
     style: 'currency',
     currency,
+    currencyDisplay: 'narrowSymbol',
     minimumFractionDigits: amount % 10 ** digits ? digits : 0,
   }).format(amount / 10 ** digits);
 };
